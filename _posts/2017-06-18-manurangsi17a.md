@@ -16,6 +16,7 @@ lastpage: 1460
 page: 1432-1460
 order: 1432
 cycles: false
+bibtex_author: Manurangsi, Pasin and Rubinstein, Aviad
 author:
 - given: Pasin
   family: Manurangsi

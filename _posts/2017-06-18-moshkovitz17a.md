@@ -25,6 +25,7 @@ lastpage: 1566
 page: 1516-1566
 order: 1516
 cycles: false
+bibtex_author: Moshkovitz, Dana and Moshkovitz, Michal
 author:
 - given: Dana
   family: Moshkovitz

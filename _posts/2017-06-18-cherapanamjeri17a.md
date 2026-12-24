@@ -25,6 +25,7 @@ lastpage: 628
 page: 593-628
 order: 593
 cycles: false
+bibtex_author: Cherapanamjeri, Yeshwanth and Jain, Prateek and Netrapalli, Praneeth
 author:
 - given: Yeshwanth
   family: Cherapanamjeri

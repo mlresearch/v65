@@ -22,6 +22,7 @@ lastpage: 1881
 page: 1849-1881
 order: 1849
 cycles: false
+bibtex_author: Vainsencher, Daniel and Mannor, Shie and Xu, Huan
 author:
 - given: Daniel
   family: Vainsencher

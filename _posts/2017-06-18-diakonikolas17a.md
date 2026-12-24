@@ -20,6 +20,7 @@ lastpage: 727
 page: 711-727
 order: 711
 cycles: false
+bibtex_author: Diakonikolas, Ilias and Kane, Daniel M. and Stewart, Alistair
 author:
 - given: Ilias
   family: Diakonikolas

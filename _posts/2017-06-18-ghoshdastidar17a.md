@@ -24,6 +24,7 @@ lastpage: 977
 page: 954-977
 order: 954
 cycles: false
+bibtex_author: Ghoshdastidar, Debarghya and Gutzeit, Maurilio and Carpentier, Alexandra and von Luxburg, Ulrike
 author:
 - given: Debarghya
   family: Ghoshdastidar

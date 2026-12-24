@@ -24,6 +24,7 @@ lastpage: 104
 page: 79-104
 order: 79
 cycles: false
+bibtex_author: Anandkumar, Anima and Deng, Yuan and Ge, Rong and Mobahi, Hossein
 author:
 - given: Anima
   family: Anandkumar

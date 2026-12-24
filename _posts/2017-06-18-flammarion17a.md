@@ -18,6 +18,7 @@ lastpage: 875
 page: 831-875
 order: 831
 cycles: false
+bibtex_author: Flammarion, Nicolas and Bach, Francis
 author:
 - given: Nicolas
   family: Flammarion

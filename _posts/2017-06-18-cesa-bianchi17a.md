@@ -22,6 +22,7 @@ lastpage: 481
 page: 465-481
 order: 465
 cycles: false
+bibtex_author: Cesa-Bianchi, Nicol{\`{o}} and Gaillard, Pierre and Gentile, Claudio and Gerchinovitz, S{\'{e}}bastien
 author:
 - given: Nicolò
   family: Cesa-Bianchi

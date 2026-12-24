@@ -30,6 +30,7 @@ lastpage: 1834
 page: 1794-1834
 order: 1794
 cycles: false
+bibtex_author: Simchowitz, Max and Jamieson, Kevin and Recht, Benjamin
 author:
 - given: Max
   family: Simchowitz

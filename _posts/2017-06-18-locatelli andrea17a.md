@@ -20,6 +20,7 @@ lastpage: 1416
 page: 1383-1416
 order: 1383
 cycles: false
+bibtex_author: Locatelli Andrea, Carpentier Alexandra and Samory, Kpotufe
 author:
 - given: Carpentier Alexandra
   family: Locatelli Andrea

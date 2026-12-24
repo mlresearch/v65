@@ -31,6 +31,7 @@ lastpage: 1618
 page: 1589-1618
 order: 1589
 cycles: false
+bibtex_author: Polyanskiy, Yury and Suresh, Ananda Theertha and Wu, Yihong
 author:
 - given: Yury
   family: Polyanskiy

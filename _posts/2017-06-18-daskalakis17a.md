@@ -30,6 +30,7 @@ lastpage: 703
 page: 697-703
 order: 697
 cycles: false
+bibtex_author: Daskalakis, Constantinos and Pan, Qinxuan
 author:
 - given: Constantinos
   family: Daskalakis
