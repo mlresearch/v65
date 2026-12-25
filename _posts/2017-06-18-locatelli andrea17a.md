@@ -1,15 +1,15 @@
 ---
 title: Adaptivity to Noise Parameters in Nonparametric Active Learning
 abstract: 'This work addresses various open questions in the theory of active learning
-  for nonparametric classification.  Our contributions are both statistical and algorithmic:
-  \beginitemize \item We establish new minimax-rates for active learning under common
-  noise conditions. These rates display interesting transitions – due to the
-  interaction between noise smoothness and margin – not present in the passive
-  setting. Some such transitions were previously conjectured, but remained unconfirmed.  \item
-  We present a generic algorithmic strategy for adaptivity to unknown noise smoothness
+  for nonparametric classification. Our contributions are both statistical and algorithmic:
+  <ul><li>We establish new minimax-rates for active learning under common <em>noise
+  conditions</em>. These rates display interesting transitions – due to the interaction
+  between noise <em>smoothness and margin</em> – not present in the passive setting.
+  Some such transitions were previously conjectured, but remained unconfirmed.</li><li>We
+  present a generic algorithmic strategy for adaptivity to unknown noise smoothness
   and margin; our strategy achieves optimal rates in many general situations; furthermore,
-  unlike in previous work, we avoid the need for adaptive confidence sets,
-  resulting in strictly milder distributional requirements. \enditemize'
+  unlike in previous work, we avoid the need for <em>adaptive confidence sets</em>,
+  resulting in strictly milder distributional requirements.</li></ul>'
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 id: locatelli andrea17a
